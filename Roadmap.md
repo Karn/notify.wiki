@@ -16,12 +16,12 @@
   - [ ] Grouping
   - [ ] Small Icon
   - [ ] Replies
-  - [ ] Get Raw Builder
+  - [x] Get Raw Builder
   - [ ] Scheduling
   - Metadata
     - [ ] Priority
     - [ ] Ongoing
-    - [ ] Categories
+    - [x] Categories
     - [ ] Sound
     - [ ] LED Color
     - [ ] Timeout
