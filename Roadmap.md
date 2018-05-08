@@ -1,6 +1,4 @@
-## Notify Roadmap
-
-##### FEATURES
+#### FEATURES
 - Standard notifications
   - [x] Default
   - [x] Text List
