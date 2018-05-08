@@ -1,6 +1,6 @@
 #### STANDARD NOTIFICATION
 
-![Standard notification]()
+[[https://github.com/karn/notify/blob/develop/docs/assets/types/default.svg|alt=Standard Notification]]
 
 Simple notifications are very easy!
 
@@ -18,7 +18,7 @@ Notify
 
 #### LIST NOTIFICATION
 
-![List notification]()
+[[https://github.com/karn/notify/blob/develop/docs/assets/types/list-text.svg|alt=List Notification]]
 
 Notifications with multiple lines are very common. Notify provides a simple DSL to build these notfications.
 
@@ -40,7 +40,7 @@ Notify
 
 #### BIG TEXT
 
-![Big text notification]()
+[[https://github.com/karn/notify/blob/develop/docs/assets/types/big-text.svg|alt=Big Text Notification]]
 
 For instances where you'd like to show a longer message you can use the `BigText` notification type. These kinds of messages are ideal for things such as email content, and news previews.
 
@@ -66,7 +66,7 @@ Notify
 
 #### BIG PICTURE
 
-![Big Picture]()
+[[https://github.com/karn/notify/blob/develop/docs/assets/types/big-picture.svg|alt=Big Picture Notification]]
 
 The big picture allows an application to notify the user in a manner similar to the [screenshot saved](https://www.androidexplained.com/wp-content/uploads/2017/10/Pixel-2-Screenshot-Notification.png) notification which shows a preview of the screenshot within the main content of the notification.
 
@@ -90,7 +90,7 @@ Notify
 
 #### MESSAGE NOTIFICATION
 
-![Message notification]()
+[[https://github.com/karn/notify/blob/develop/docs/assets/types/messages.svg|alt=Message Notification]]
 
 The message notification is useful when displaying conversations within an application. It can also be useful to set the `headerText` field of the `Header` block with the number of messages outside the scope (list.size - 6).
 
