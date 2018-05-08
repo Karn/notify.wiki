@@ -1,5 +1,3 @@
-## Notification Types
-
 #### STANDARD NOTIFICATION
 
 ![Standard notification]()
@@ -57,9 +55,34 @@ Notify
         // The second line of the expanded notification.
         expandedText = "Try our newest dessert option!"
         // Large string that is displayed under the line above.
-        bigText = "Our own Fabulous Godiva Chocolate Brownie, Vanilla Ice Cream, "+ 
-                  "Hot Fudge, Whipped Cream and Toasted Almonds.\n\n" +
-                  "Come try this delicious new dessert and get two for the price of one!"
+        bigText = "Our own Fabulous Godiva Chocolate Brownie, Vanilla " +
+                  "Ice Cream, Hot Fudge, Whipped Cream and Toasted " + 
+                  "Almonds.\n\n" +
+                  "Come try this delicious new dessert and get two for " +
+                  "the price of one!"
+    }
+    .show()
+```
+
+#### BIG PICTURE
+
+![Big Picture]()
+
+The big picture allows an application to notify the user in a manner similar to the [screenshot saved](https://www.androidexplained.com/wp-content/uploads/2017/10/Pixel-2-Screenshot-Notification.png) notification which shows a preview of the screenshot within the main content of the notification.
+
+```Kotlin
+Notify
+    .with(context)
+    .asBigPicture {
+        // The title of the notification.
+        title = "Chocolate brownie sundae"
+        // The second line of the (collapsed) notification.
+        text = "Get a look at this amazing dessert!"
+        // The second line of the expanded notification.
+        expandedText = "The delicious brownie sundae now available."
+        // A bitmap that is to be shown. The system will automatically resize the image.
+        image = BitmapFactory.decodeResource(context.resources,
+                                             R.drawable.chocolate_brownie_sundae)
     }
     .show()
 ```
