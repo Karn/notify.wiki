@@ -80,9 +80,39 @@ Notify
         text = "Get a look at this amazing dessert!"
         // The second line of the expanded notification.
         expandedText = "The delicious brownie sundae now available."
-        // A bitmap that is to be shown. The system will automatically resize the image.
+        // A bitmap that is to be shown. The system will automatically resize
+        // the image.
         image = BitmapFactory.decodeResource(context.resources,
                                              R.drawable.chocolate_brownie_sundae)
+    }
+    .show()
+```
+
+#### MESSAGE NOTIFICATION
+
+![Message notification]()
+
+The message notification is useful when displaying conversations within an application. It can also be useful to set the `headerText` field of the `Header` block with the number of messages outside the scope (list.size - 6).
+
+```Kotlin
+Notify
+    .with(context)
+    .asMessage {
+        userDisplayName = "Karn"
+        conversationTitle = "Sundae chat"
+        messages = Arrays.asList(
+                       NotificationCompat.MessagingStyle.Message(
+                           "Are you guys ready to try the Strawberry sundae?",
+                           System.currentTimeMillis() - (6 * 60 * 1000), // 6 Mins ago
+                           "Karn"),
+                       NotificationCompat.MessagingStyle.Message(
+                           "Yeah! I've heard great things about this place.",
+                           System.currentTimeMillis() - (5 * 60 * 1000), // 5 Mins ago
+                           "Nitish"),
+                       NotificationCompat.MessagingStyle.Message("What time are you getting there Karn?",
+                           System.currentTimeMillis() - (1 * 60 * 1000), // 1 Mins ago
+                           "Moez")
+                    )
     }
     .show()
 ```
