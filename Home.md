@@ -7,3 +7,4 @@ Simplified notification delivery for android.
 - Installation guide
 - Recipies
 - [Notification Types](./../Notification-types)
+- [Roadmap](./../Roadmap)
